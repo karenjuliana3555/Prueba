@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pintumel S.A.S</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><img src="Imagenes/Logo_Pintumel.png" alt="Pintumel Logo"></a>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="#" data-es="PRODUCTOS" data-en="PRODUCTS">PRODUCTOS</a></li>
+        <li><a href="#" data-es="SERVICIOS" data-en="SERVICES">SERVICIOS</a></li>
+        <li><a href="#" data-es="TRAYECTORIA" data-en="TRAJECTORY">TRAYECTORIA</a></li>
+        <li><a href="#" data-es="COMPAÑÍA" data-en="COMPANY">COMPAÑÍA</a></li>
+        <li><a href="#" data-es="CONTACTO" data-en="CONTACT">CONTACTO</a></li>
+      </ul>
+      <div class="search-lang">
+        <input type="text" placeholder="Buscar" class="search-input">
+        <button class="lang-btn" id="langBtn">🌐</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="slider" id="slider">
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <img src="Imagenes/imagen carrusel1.png" alt="Fábrica Pintumel">
+        <div class="caption">
+          <h2 data-es="Calidad e innovación" data-en="Quality and innovation">Calidad e innovación</h2>
+          <p data-es="Comprometidos con la excelencia en cada producto."
+             data-en="Committed to excellence in every product.">
+             Comprometidos con la excelencia en cada producto.
+          </p>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <img src="Imagenes/imagen carrusel2.jpg" alt="Aplicación de pintura">
+        <div class="caption">
+          <h2 data-es="Colores que inspiran" data-en="Colors that inspire">Colores que inspiran</h2>
+          <p data-es="Creamos tonos únicos para cada espacio."
+             data-en="We create unique shades for every space.">
+             Creamos tonos únicos para cada espacio.
+          </p>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide">
+        <img src="Imagenes/imagen carrusel3.png" alt="Variedad de colores">
+        <div class="caption">
+          <h2 data-es="Pinturas de confianza" data-en="Paints you can trust">Pinturas de confianza</h2>
+          <p data-es="Más de 20 años acompañando grandes proyectos."
+             data-en="Over 20 years supporting great projects.">
+             Más de 20 años acompañando grandes proyectos.
+          </p>
+        </div>
+      </div>
+
+      <!-- Indicadores -->
+      <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
